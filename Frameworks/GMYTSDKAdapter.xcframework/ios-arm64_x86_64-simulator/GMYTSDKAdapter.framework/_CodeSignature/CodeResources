@@ -4,25 +4,13 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>Frameworks/YTAdSDK.framework/Info.plist</key>
-		<data>
-		kHLIU3p5DFFK/sUyFFa+nQjhtMY=
-		</data>
-		<key>Frameworks/YTAdSDK.framework/YTAdSDK</key>
-		<data>
-		BEQUXsiPCN12X9OPhG4H9KUytdM=
-		</data>
-		<key>Frameworks/YTAdSDK.framework/_CodeSignature/CodeResources</key>
-		<data>
-		JAcqPszabon1aC9Sot5YjLxx7Es=
-		</data>
 		<key>Headers/GMYTSDKAdapter.h</key>
 		<data>
 		anFNsLMjMFG/2zfutAEJprOIuvw=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		10o2gKsaPX/CFDldO56nvikbDS0=
+		bq/eubczVy/X9+SG60Z8ks7aw4w=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -31,27 +19,6 @@
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>Frameworks/YTAdSDK.framework/Info.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			GtzrK6OsZWBGnV2kwHp3Ljt39l67artgN67fJRZvpos=
-			</data>
-		</dict>
-		<key>Frameworks/YTAdSDK.framework/YTAdSDK</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			GwwAH0qjyZuWP0/NRCp1daKjlDNF0Jr0WAqWoNMIJVQ=
-			</data>
-		</dict>
-		<key>Frameworks/YTAdSDK.framework/_CodeSignature/CodeResources</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mM4M6wS/4j7gYZSu1IaGYsuoEQ0GT+LKBor6qUHHRog=
-			</data>
-		</dict>
 		<key>Headers/GMYTSDKAdapter.h</key>
 		<dict>
 			<key>hash2</key>

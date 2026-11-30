@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "GMYTSDKAdapter"
-  spec.version      = "2.0.4"
+  spec.version      = "2.0.5"
   spec.summary      = "iOS开源工具SDK，封装网络、广告、埋点、基础组件"
 
   
@@ -41,8 +41,8 @@ DESC
   spec.frameworks = "UIKit", "Foundation"
 
   # 4. 第三方依赖（如有，示例）
-  spec.dependency "Ads-CN-Beta/BUAdSDK", "~> 7.8.0.2"
-  spec.dependency "Ads-CN-Beta/CSJMediation", "~> 7.8.0.2"
+  spec.dependency "Ads-CN-Beta/BUAdSDK", "~> 7.9.0.5"
+  spec.dependency "Ads-CN-Beta/CSJMediation", "~> 7.9.0.5"
   spec.dependency "YTAdSDK", "~> 2.0.4"
 
   # 二进制框架路径
